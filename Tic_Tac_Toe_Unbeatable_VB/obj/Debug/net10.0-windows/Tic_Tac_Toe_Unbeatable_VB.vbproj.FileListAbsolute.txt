@@ -1,0 +1,15 @@
+d:\ESPE\Videojuegos\P1PROYECTO\Tic-Tac-Toe-Game-Windows-Professor\Tic-Tac-Toe-Versión-IA-Fuerte\Tic_Tac_Toe_Unbeatable_VB\bin\Debug\net10.0-windows\resources\pocoyo-bailando.gif
+d:\ESPE\Videojuegos\P1PROYECTO\Tic-Tac-Toe-Game-Windows-Professor\Tic-Tac-Toe-Versión-IA-Fuerte\Tic_Tac_Toe_Unbeatable_VB\bin\Debug\net10.0-windows\Tic_Tac_Toe_Unbeatable_VB.exe
+d:\ESPE\Videojuegos\P1PROYECTO\Tic-Tac-Toe-Game-Windows-Professor\Tic-Tac-Toe-Versión-IA-Fuerte\Tic_Tac_Toe_Unbeatable_VB\bin\Debug\net10.0-windows\Tic_Tac_Toe_Unbeatable_VB.deps.json
+d:\ESPE\Videojuegos\P1PROYECTO\Tic-Tac-Toe-Game-Windows-Professor\Tic-Tac-Toe-Versión-IA-Fuerte\Tic_Tac_Toe_Unbeatable_VB\bin\Debug\net10.0-windows\Tic_Tac_Toe_Unbeatable_VB.runtimeconfig.json
+d:\ESPE\Videojuegos\P1PROYECTO\Tic-Tac-Toe-Game-Windows-Professor\Tic-Tac-Toe-Versión-IA-Fuerte\Tic_Tac_Toe_Unbeatable_VB\bin\Debug\net10.0-windows\Tic_Tac_Toe_Unbeatable_VB.dll
+d:\ESPE\Videojuegos\P1PROYECTO\Tic-Tac-Toe-Game-Windows-Professor\Tic-Tac-Toe-Versión-IA-Fuerte\Tic_Tac_Toe_Unbeatable_VB\bin\Debug\net10.0-windows\Tic_Tac_Toe_Unbeatable_VB.pdb
+d:\ESPE\Videojuegos\P1PROYECTO\Tic-Tac-Toe-Game-Windows-Professor\Tic-Tac-Toe-Versión-IA-Fuerte\Tic_Tac_Toe_Unbeatable_VB\obj\Debug\net10.0-windows\Tic_Tac_Toe_Unbeatable_VB.GeneratedMSBuildEditorConfig.editorconfig
+d:\ESPE\Videojuegos\P1PROYECTO\Tic-Tac-Toe-Game-Windows-Professor\Tic-Tac-Toe-Versión-IA-Fuerte\Tic_Tac_Toe_Unbeatable_VB\obj\Debug\net10.0-windows\Tic_Tac_Toe_Unbeatable_VB.AssemblyInfoInputs.cache
+d:\ESPE\Videojuegos\P1PROYECTO\Tic-Tac-Toe-Game-Windows-Professor\Tic-Tac-Toe-Versión-IA-Fuerte\Tic_Tac_Toe_Unbeatable_VB\obj\Debug\net10.0-windows\Tic_Tac_Toe_Unbeatable_VB.AssemblyInfo.vb
+d:\ESPE\Videojuegos\P1PROYECTO\Tic-Tac-Toe-Game-Windows-Professor\Tic-Tac-Toe-Versión-IA-Fuerte\Tic_Tac_Toe_Unbeatable_VB\obj\Debug\net10.0-windows\Tic_Tac_Toe_Unbeatable_VB.vbproj.CoreCompileInputs.cache
+d:\ESPE\Videojuegos\P1PROYECTO\Tic-Tac-Toe-Game-Windows-Professor\Tic-Tac-Toe-Versión-IA-Fuerte\Tic_Tac_Toe_Unbeatable_VB\obj\Debug\net10.0-windows\Tic_Tac_Toe_Unbeatable_VB.dll
+d:\ESPE\Videojuegos\P1PROYECTO\Tic-Tac-Toe-Game-Windows-Professor\Tic-Tac-Toe-Versión-IA-Fuerte\Tic_Tac_Toe_Unbeatable_VB\obj\Debug\net10.0-windows\refint\Tic_Tac_Toe_Unbeatable_VB.dll
+d:\ESPE\Videojuegos\P1PROYECTO\Tic-Tac-Toe-Game-Windows-Professor\Tic-Tac-Toe-Versión-IA-Fuerte\Tic_Tac_Toe_Unbeatable_VB\obj\Debug\net10.0-windows\Tic_Tac_Toe_Unbeatable_VB.pdb
+d:\ESPE\Videojuegos\P1PROYECTO\Tic-Tac-Toe-Game-Windows-Professor\Tic-Tac-Toe-Versión-IA-Fuerte\Tic_Tac_Toe_Unbeatable_VB\obj\Debug\net10.0-windows\Tic_Tac_Toe_Unbeatable_VB.genruntimeconfig.cache
+d:\ESPE\Videojuegos\P1PROYECTO\Tic-Tac-Toe-Game-Windows-Professor\Tic-Tac-Toe-Versión-IA-Fuerte\Tic_Tac_Toe_Unbeatable_VB\obj\Debug\net10.0-windows\ref\Tic_Tac_Toe_Unbeatable_VB.dll

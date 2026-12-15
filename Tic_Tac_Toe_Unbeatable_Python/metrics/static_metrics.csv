@@ -1,0 +1,3 @@
+language,file,physical_lines,code_lines,blank_lines,comment_lines,file_bytes,method_definitions,logical_algorithm_methods,decision_keywords,imports_or_usings
+C#,D:\ESPE\Videojuegos\P1PROYECTO\Tic-Tac-Toe-Game-Windows-Professor\Tic-Tac-Toe-Versión-IA-Fuerte\WinAppTicTacToe\WinAppTicTacToe\UnbeatableAIController.cs,539,417,39,83,21820,13,13,97,7
+Python,D:\ESPE\Videojuegos\P1PROYECTO\Tic-Tac-Toe-Game-Windows-Professor\Tic-Tac-Toe-Versión-IA-Fuerte\Tic_Tac_Toe_Unbeatable_Python\core\unbeatable_ai_controller.py,572,492,54,26,19942,21,13,99,5

@@ -1,0 +1,4 @@
+language,scenario,average_ns,repetitions
+C#,"NPC gana en fila",594.4,50000
+C#,"NPC bloquea al usuario",60.532,50000
+C#,"Decision con respaldo aleatorio",486.26,50000

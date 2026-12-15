@@ -1,0 +1,4 @@
+language,scenario,average_ns,repetitions
+Python,NPC gana en fila,608.068,50000
+Python,NPC bloquea al usuario,1745.284,50000
+Python,Decision con respaldo aleatorio,31095.368,50000
