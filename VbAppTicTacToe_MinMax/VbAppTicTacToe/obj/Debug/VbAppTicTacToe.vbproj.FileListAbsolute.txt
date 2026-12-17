@@ -1,0 +1,9 @@
+C:\Users\andre\Downloads\Tic-Tac-Toe-Game-Windows-Professor\Tic-Tac-Toe-Game-Windows-Professor\Tic-Tac-Toe-Version-MiniMax\WinAppTicTacToe\VbAppTicTacToe_MinMax\VbAppTicTacToe\bin\Debug\VbAppTicTacToe.exe.config
+C:\Users\andre\Downloads\Tic-Tac-Toe-Game-Windows-Professor\Tic-Tac-Toe-Game-Windows-Professor\Tic-Tac-Toe-Version-MiniMax\WinAppTicTacToe\VbAppTicTacToe_MinMax\VbAppTicTacToe\bin\Debug\VbAppTicTacToe.exe
+C:\Users\andre\Downloads\Tic-Tac-Toe-Game-Windows-Professor\Tic-Tac-Toe-Game-Windows-Professor\Tic-Tac-Toe-Version-MiniMax\WinAppTicTacToe\VbAppTicTacToe_MinMax\VbAppTicTacToe\bin\Debug\VbAppTicTacToe.pdb
+C:\Users\andre\Downloads\Tic-Tac-Toe-Game-Windows-Professor\Tic-Tac-Toe-Game-Windows-Professor\Tic-Tac-Toe-Version-MiniMax\WinAppTicTacToe\VbAppTicTacToe_MinMax\VbAppTicTacToe\obj\Debug\VbAppTicTacToe.vbproj.AssemblyReference.cache
+C:\Users\andre\Downloads\Tic-Tac-Toe-Game-Windows-Professor\Tic-Tac-Toe-Game-Windows-Professor\Tic-Tac-Toe-Version-MiniMax\WinAppTicTacToe\VbAppTicTacToe_MinMax\VbAppTicTacToe\obj\Debug\VbAppTicTacToe.frmTicTacToe.resources
+C:\Users\andre\Downloads\Tic-Tac-Toe-Game-Windows-Professor\Tic-Tac-Toe-Game-Windows-Professor\Tic-Tac-Toe-Version-MiniMax\WinAppTicTacToe\VbAppTicTacToe_MinMax\VbAppTicTacToe\obj\Debug\VbAppTicTacToe.vbproj.GenerateResource.cache
+C:\Users\andre\Downloads\Tic-Tac-Toe-Game-Windows-Professor\Tic-Tac-Toe-Game-Windows-Professor\Tic-Tac-Toe-Version-MiniMax\WinAppTicTacToe\VbAppTicTacToe_MinMax\VbAppTicTacToe\obj\Debug\VbAppTicTacToe.vbproj.CoreCompileInputs.cache
+C:\Users\andre\Downloads\Tic-Tac-Toe-Game-Windows-Professor\Tic-Tac-Toe-Game-Windows-Professor\Tic-Tac-Toe-Version-MiniMax\WinAppTicTacToe\VbAppTicTacToe_MinMax\VbAppTicTacToe\obj\Debug\VbAppTicTacToe.exe
+C:\Users\andre\Downloads\Tic-Tac-Toe-Game-Windows-Professor\Tic-Tac-Toe-Game-Windows-Professor\Tic-Tac-Toe-Version-MiniMax\WinAppTicTacToe\VbAppTicTacToe_MinMax\VbAppTicTacToe\obj\Debug\VbAppTicTacToe.pdb
